@@ -24,7 +24,7 @@ Trust, but verify. Then keep the receipt.
 ## ✨ Highlights
 
 - 📷 **Document scanning** with camera capture and image enhancement
-- 🔤 **OCR extraction** powered by EasyOCR on the Python backend
+- 🔤 **OCR extraction** powered by Tesseract OCR on the Python backend
 - 🧑 **Face verification** between the document photo and a live selfie
 - 🗂️ **Verification records** with IP and device details for every check
 - 🔐 **Auth, OTP, rate limiting and API keys** on the backend
@@ -36,7 +36,7 @@ Trust, but verify. Then keep the receipt.
 React + TypeScript + Vite  (this repo)
         |
         v  REST API
-FastAPI + EasyOCR + face verification
+FastAPI + Tesseract OCR + face verification
         |
         v
 PostgreSQL / SQLite + verification records
